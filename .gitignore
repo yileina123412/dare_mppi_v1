@@ -13,3 +13,5 @@
 **/**.egg-info/**
 **/maps_test/**
 **/maps_train/**
+**/obs_dynamic_maps/**
+**/dynamic_map/**
