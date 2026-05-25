@@ -340,19 +340,19 @@ def main() -> None:
     parser.add_argument(
         "--map-dir",
         type=str,
-        default="/home/furina/code_learnning/DARE/maps_train",
+        default="/home/furina/code_learnning/DARE/maps_test",
         help="默认底图文件夹",
     )
     parser.add_argument(
         "--init-dir",
         type=str,
-        default="obs_dynamic_maps/maps",
+        default="obs_dynamic_maps_test/maps",
         help="默认动态障碍物配置文件夹",
     )
     parser.add_argument(
         "--out-dir",
         type=str,
-        default="obs_dynamic_maps/expert_data",
+        default="obs_dynamic_maps_test/expert_data",
         help="生成的专家轨迹保存文件夹",
     )
 

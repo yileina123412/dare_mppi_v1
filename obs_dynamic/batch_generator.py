@@ -18,7 +18,7 @@ def main():
     parser.add_argument(
         "--report-dir",
         type=str,
-        default="obs_dynamic_maps/expert_data",
+        default="obs_dynamic_maps_test/expert_data",
         help="报告保存路径",
     )
     args = parser.parse_args()
